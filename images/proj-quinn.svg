@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#0E2A3A" />
+      <stop offset="55%" stop-color="#080C14" />
+      <stop offset="100%" stop-color="#050609" />
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="62%" stop-color="#6366F1" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#080C14" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F26430" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#F26430" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <circle cx="820" cy="260" r="260" fill="url(#halo)" />
+  <circle cx="640" cy="340" r="260" fill="url(#core)" />
+  <!-- Concentric HUD Rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="640" cy="340" r="210" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="14 10" />
+    <circle cx="640" cy="340" r="172" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="90 30 40 25" />
+    <ellipse cx="640" cy="340" rx="235" ry="92" transform="rotate(-18 640 340)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.8" />
+    <ellipse cx="640" cy="340" rx="235" ry="92" transform="rotate(24 640 340)" stroke="#F26430" stroke-opacity="0.45" stroke-width="1.6" />
+    <ellipse cx="640" cy="340" rx="185" ry="62" transform="rotate(-52 640 340)" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2" />
+  </g>
+  <!-- Particle Sphere Dots -->
+  <g filter="url(#glow)">
+    <circle cx="640" cy="340" r="78" fill="none" stroke="#7DD3FC" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="2 10" />
+    <circle cx="640" cy="340" r="112" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 14" />
+    <circle cx="640" cy="340" r="142" fill="none" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="2 18" />
+    <circle cx="640" cy="340" r="24" fill="#E0F2FE" />
+  </g>
+  <!-- Minimal Floating HUD Panels -->
+  <g font-family="monospace">
+    <rect x="64" y="64" width="230" height="72" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" />
+    <text x="86" y="94" fill="#38BDF8" font-size="11" letter-spacing="2">SYSTEM // QUINN AI</text>
+    <text x="86" y="118" fill="#F8FAFC" font-size="18" font-weight="bold">LIVE GROUNDING</text>
+
+    <rect x="986" y="64" width="230" height="92" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#F26430" stroke-opacity="0.28" />
+    <text x="1008" y="94" fill="#F26430" font-size="11" letter-spacing="2">MODEL ROUTER</text>
+    <text x="1008" y="118" fill="#F8FAFC" font-size="14">Gemini · Claude · Grok</text>
+    <text x="1008" y="138" fill="#38BDF8" font-size="11">PySide6 Desktop Core</text>
+
+    <rect x="440" y="592" width="400" height="58" rx="29" fill="#0F172A" fill-opacity="0.8" stroke="#FFFFFF" stroke-opacity="0.16" />
+    <circle cx="476" cy="621" r="6" fill="#22C55E" />
+    <text x="496" y="626" fill="#E2E8F0" font-size="15" letter-spacing="1.5">QUINN DESKTOP ASSISTANT · READY</text>
+  </g>
+</svg>

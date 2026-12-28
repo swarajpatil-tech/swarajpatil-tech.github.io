@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" width="600" height="840">
+  <defs>
+    <linearGradient id="lb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d0e28" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="840" rx="36" fill="url(#lb)" />
+  <rect x="0" y="0" width="600" height="18" fill="#ea580c" />
+  <!-- Acoustic Guitar Mark -->
+  <g transform="translate(300, 265)" fill="none" stroke="#fde68a" stroke-width="5">
+    <circle cx="0" cy="45" r="78" fill="#ea580c" fill-opacity="0.16" />
+    <circle cx="0" cy="-22" r="46" fill="#ea580c" fill-opacity="0.16" />
+    <circle cx="0" cy="18" r="22" stroke="#fb923c" stroke-width="4" />
+    <rect x="-11" y="-175" width="22" height="118" rx="4" fill="#fde68a" />
+    <line x1="-5" y1="-170" x2="-5" y2="95" stroke="#fff7ed" stroke-width="1.5" opacity="0.65" />
+    <line x1="0" y1="-170" x2="0" y2="95" stroke="#fff7ed" stroke-width="1.5" opacity="0.65" />
+    <line x1="5" y1="-170" x2="5" y2="95" stroke="#fff7ed" stroke-width="1.5" opacity="0.65" />
+  </g>
+  <text x="300" y="475" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="40">SWARAJ PATIL</text>
+  <text x="300" y="520" text-anchor="middle" fill="#fb923c" font-family="monospace" font-size="19" letter-spacing="4">WEB · UI/UX · AI AGENTS</text>
+  <line x1="120" y1="560" x2="480" y2="560" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" />
+  <text x="300" y="612" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="22">Nashik, Maharashtra, India</text>
+  <text x="300" y="655" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="19">Trinity Certified Acoustic Guitarist</text>
+  <text x="300" y="700" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="17">+91 93700 12996</text>
+  <text x="300" y="736" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="15">jayshripatil5815@gmail.com</text>
+  <text x="300" y="782" text-anchor="middle" fill="#2dd4bf" font-family="monospace" font-size="16">@swaraj.frr</text>
+</svg>

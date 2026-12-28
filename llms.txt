@@ -1,0 +1,30 @@
+# Swaraj Patil
+
+> Web & app developer, UI/UX designer, and AI automation builder based in Nashik, Maharashtra, India.
+
+## Summary
+Swaraj Patil designs and builds fast, responsive websites, interactive 3D WebGL experiences, business dashboards, and AI-powered automation workflows for local businesses, organizations, and creators. He is also a Trinity Certified acoustic guitarist.
+
+## Services
+- Web Development (React, TypeScript, Vite, Tailwind CSS, SEO)
+- UI/UX & 3D Design (Editorial layouts, smooth scroll animations, Three.js / WebGL)
+- AI & Automation (Embedded AI assistants, vision tools, connected workflows)
+- Business Dashboards (Revenue, channel-wise orders, inventory, customer activity)
+
+## Selected Projects
+- [Physica360](https://physica360.github.io/) — Interactive WebGL2 3D science & engineering lab with Gemini AI 3D Studio.
+- [PureFrame Studio](https://pureframe.netlify.app/) — Zero-upload browser-local image cleanup & synthesis tool.
+- [PforPIX](https://pforpix.netlify.app/) — AI YouTube thumbnail marketplace.
+- [NEES1](https://nees1.netlify.app/) — Institutional website in Nashik.
+- [Deeps In Market](https://deepsinmarket.netlify.app/) — Multilingual stock market training & advisory platform.
+- [Rainatek](https://rainatek.netlify.app/) — Enterprise IT & ERP consulting website.
+- [Unicus Estate](https://swarajpatil-tech.github.io/unicus-estate/) — Hill-estate concept website with interactive SVG masterplan.
+- [Nashik Demos Collection](https://github.com/swarajpatil-tech/nashik-demos) — 39 self-contained HTML/CSS/JS demo websites for local businesses in Nashik.
+- [Madly Wholesale](https://madlysale.netlify.app/) — Dark & gold wholesale storefront with tiered volume pricing.
+- [Luxury Watch Experience](https://watch56.netlify.app/) — Editorial horology showcase.
+- [Swaraj Pro Web Suite](https://swarajpro1.netlify.app/) — Hardware-inspired interactive web suite.
+
+## Profiles
+- Portfolio: https://swarajpatil-tech.github.io/
+- GitHub: https://github.com/swarajpatil-tech
+- Instagram: https://instagram.com/swaraj.frr

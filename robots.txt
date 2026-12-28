@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://swarajpatil-tech.github.io/sitemap.xml
+Sitemap: https://swarajpatil-tech.github.io/sitemap.txt
